@@ -1,6 +1,7 @@
 {
   "expo": {
     "name": "tp-props",
+    "displayName": "tp-props",
     "slug": "tp-props",
     "version": "1.0.0",
     "orientation": "portrait",
